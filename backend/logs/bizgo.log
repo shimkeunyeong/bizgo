@@ -1,0 +1,905 @@
+{"asctime": "2025-09-04 12:36:33,683", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 12:36:33,684", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 12:36:33,684", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 12:37:07,237", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328", "error": "Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.", "event": "initialization_failed"}
+{"asctime": "2025-09-04 13:33:46,453", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 13:33:46,453", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 13:33:46,453", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 13:33:49,719", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328", "error": "Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.", "event": "initialization_failed"}
+{"asctime": "2025-09-04 14:21:08,541", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:21:09,798", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:21:10,633", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:21:10,634", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 14:21:10,634", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 14:21:10,733", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 14:21:16,782", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 14:21:20,093", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 14:22:02,577", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 14:51:35,426", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:51:36,615", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:51:37,443", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:51:37,445", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 14:51:37,445", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 14:51:37,518", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 14:51:41,065", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 14:51:44,710", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 14:52:54,116", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 14:52:54,461", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:52:54,538", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 14:52:55,628", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:52:55,629", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 14:52:55,629", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 14:52:55,699", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 14:52:59,280", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 14:53:02,760", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 14:53:02,795", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 14:53:03,283", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 14:53:04,393", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 14:53:04,669", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:53:05,752", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:53:05,754", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 14:53:05,754", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 14:53:05,867", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 14:53:08,602", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 14:53:11,715", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 14:53:11,730", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 14:53:11,841", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 28, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 50, in setup\n    self.vector_store = FAISS.load_local(\n                        ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_community/vectorstores/faiss.py\", line 1117, in load_local\n    return cls(embeddings, index, docstore, index_to_docstore_id, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "event": "initialization_failed"}
+{"asctime": "2025-09-04 14:53:39,752", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 14:53:44,949", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:53:45,997", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:53:46,762", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 14:53:46,763", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 14:53:46,763", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 14:53:46,839", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 14:53:49,788", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 14:53:53,236", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 14:53:53,268", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 14:53:53,381", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 28, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 50, in setup\n    self.vector_store = FAISS.load_local(\n                        ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_community/vectorstores/faiss.py\", line 1117, in load_local\n    return cls(embeddings, index, docstore, index_to_docstore_id, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "event": "initialization_failed"}
+{"asctime": "2025-09-04 14:59:36,255", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:02:20,770", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:02:21,909", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:02:22,691", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:02:22,693", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:02:22,693", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:02:22,732", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:02:26,375", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:02:29,945", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:02:29,977", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:02:30,090", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 28, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 50, in setup\n    self.vector_store = FAISS.load_local(\n                        ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_community/vectorstores/faiss.py\", line 1117, in load_local\n    return cls(embeddings, index, docstore, index_to_docstore_id, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "event": "initialization_failed"}
+{"asctime": "2025-09-04 15:04:57,744", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 15:04:57,850", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:04:59,060", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:04:59,171", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 15:05:00,035", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:05:00,036", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:05:00,036", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:05:00,130", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:05:03,219", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:05:06,581", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:05:06,596", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:05:06,710", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 15:05:16,213", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:05:19,930", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:05:20,987", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:05:21,752", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:05:21,753", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:05:21,753", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:05:21,818", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:05:24,690", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:05:28,336", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:05:28,373", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:05:28,522", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 15:06:34,826", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 15:06:35,028", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:06:36,139", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:06:36,225", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 15:06:37,120", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:06:37,121", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:06:37,121", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:06:37,179", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:06:40,377", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:06:43,878", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:06:43,895", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:06:44,007", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 28, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 50, in setup\n    self.vector_store = FAISS.load_local(\n                        ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_community/vectorstores/faiss.py\", line 1117, in load_local\n    return cls(embeddings, index, docstore, index_to_docstore_id, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "event": "initialization_failed"}
+{"asctime": "2025-09-04 15:07:09,859", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 15:07:10,006", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:07:10,923", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:07:11,058", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 15:07:11,850", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:07:11,851", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:07:11,851", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:07:11,908", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:07:14,928", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:07:18,467", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:07:18,483", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:07:18,593", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 28, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 50, in setup\n    self.vector_store = FAISS.load_local(\n                        ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_community/vectorstores/faiss.py\", line 1117, in load_local\n    return cls(embeddings, index, docstore, index_to_docstore_id, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "event": "initialization_failed"}
+{"asctime": "2025-09-04 15:08:22,701", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:08:25,365", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:08:26,447", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:08:27,213", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:08:27,214", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:08:27,214", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:08:27,274", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:08:30,392", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:08:33,869", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:08:33,901", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:08:34,025", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 28, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 50, in setup\n    self.vector_store = FAISS.load_local(\n                        ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_community/vectorstores/faiss.py\", line 1117, in load_local\n    return cls(embeddings, index, docstore, index_to_docstore_id, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: FAISS.__init__() got an unexpected keyword argument 'allow_dangerous_deserialization'", "event": "initialization_failed"}
+{"asctime": "2025-09-04 15:10:21,400", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 15:10:21,523", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:10:22,650", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:10:22,770", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 15:10:23,624", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:10:23,626", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:10:23,626", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:10:23,669", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:10:26,780", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:10:30,128", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:10:30,145", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:10:30,260", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 15:11:11,522", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:16:21,009", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:16:22,239", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:16:23,048", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:16:23,049", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:16:23,050", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:16:23,097", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:16:26,908", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:16:30,449", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:16:30,477", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:16:30,588", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 15:18:17,386", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 15:18:17,493", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:18:18,665", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:18:18,794", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 15:18:19,658", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:18:19,659", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:18:19,659", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:18:19,748", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:18:22,830", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:18:27,319", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:18:27,336", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:18:27,451", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 15:22:33,747", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:30:07,368", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:30:08,312", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:30:08,920", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:30:08,922", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:30:08,922", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:30:08,955", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:30:12,586", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:30:17,092", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:30:17,122", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:30:17,145", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 15:34:56,637", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:50:39,575", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:50:40,485", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:50:41,074", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:50:41,075", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:50:41,075", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:50:41,148", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:50:44,648", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:50:48,183", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 27, in lifespan\n    rag_system = BizGoRAG()\n                 ^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 37, in __init__\n    self.llm = ChatOpenAI(\n               ^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_core/load/serializable.py\", line 113, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/pydantic/v1/main.py\", line 347, in __init__\n    raise validation_error\npydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "event": "initialization_failed"}
+{"asctime": "2025-09-04 15:51:41,965", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:51:49,170", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 15:51:51,377", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:51:52,223", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:51:52,787", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 15:51:52,788", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 15:51:52,788", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 15:51:52,872", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 15:51:55,936", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 15:51:59,146", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 15:51:59,176", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 15:51:59,197", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 16:03:57,763", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 16:04:00,374", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 16:04:01,617", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 16:04:02,470", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 16:04:02,471", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 16:04:02,471", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 16:04:02,538", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 16:04:07,179", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 16:04:11,073", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 16:04:11,117", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 16:04:11,148", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 16:12:56,530", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 16:12:56,950", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 16:16:10,027", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 16:17:25,017", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 16:19:41,697", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 16:20:22,048", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 16:25:35,254", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:35:55,079", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:35:56,608", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:35:57,570", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:35:57,572", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:35:57,572", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:35:57,639", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:36:02,995", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:36:06,594", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 27, in lifespan\n    rag_system = BizGoRAG()\n                 ^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 37, in __init__\n    self.llm = ChatOpenAI(\n               ^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_core/load/serializable.py\", line 113, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/pydantic/v1/main.py\", line 347, in __init__\n    raise validation_error\npydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "event": "initialization_failed"}
+{"asctime": "2025-09-04 19:38:25,868", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:38:26,038", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:38:27,485", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:38:27,498", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:38:27,863", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:38:28,745", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:38:28,747", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:38:28,747", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:38:28,815", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:38:33,849", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:38:36,998", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 27, in lifespan\n    rag_system = BizGoRAG()\n                 ^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 37, in __init__\n    self.llm = ChatOpenAI(\n               ^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_core/load/serializable.py\", line 113, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/pydantic/v1/main.py\", line 347, in __init__\n    raise validation_error\npydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "event": "initialization_failed"}
+{"asctime": "2025-09-04 19:39:27,269", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:39:27,455", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:39:28,947", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:39:29,056", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:39:29,312", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:39:30,244", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:39:30,245", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:39:30,245", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:39:30,321", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:39:34,949", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:39:38,094", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 27, in lifespan\n    rag_system = BizGoRAG()\n                 ^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 37, in __init__\n    self.llm = ChatOpenAI(\n               ^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_core/load/serializable.py\", line 113, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/pydantic/v1/main.py\", line 347, in __init__\n    raise validation_error\npydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "event": "initialization_failed"}
+{"asctime": "2025-09-04 19:39:52,153", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:40:00,569", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:01,993", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:03,051", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:03,052", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:40:03,052", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:40:03,101", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:40:07,938", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:40:11,271", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 27, in lifespan\n    rag_system = BizGoRAG()\n                 ^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 37, in __init__\n    self.llm = ChatOpenAI(\n               ^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_core/load/serializable.py\", line 113, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/pydantic/v1/main.py\", line 347, in __init__\n    raise validation_error\npydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "event": "initialization_failed"}
+{"asctime": "2025-09-04 19:40:38,572", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:40:38,767", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:40:39,802", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:39,884", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 19:40:40,962", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:40,963", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:40:40,964", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:40:41,003", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:40:45,532", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:40:48,666", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 27, in lifespan\n    rag_system = BizGoRAG()\n                 ^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 37, in __init__\n    self.llm = ChatOpenAI(\n               ^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_core/load/serializable.py\", line 113, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/pydantic/v1/main.py\", line 347, in __init__\n    raise validation_error\npydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "event": "initialization_failed"}
+{"asctime": "2025-09-04 19:40:48,873", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:40:51,262", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:52,625", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:53,555", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:40:53,556", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:40:53,556", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:40:53,604", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:40:57,591", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:41:01,123", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 27, in lifespan\n    rag_system = BizGoRAG()\n                 ^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 37, in __init__\n    self.llm = ChatOpenAI(\n               ^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_core/load/serializable.py\", line 113, in __init__\n    super().__init__(*args, **kwargs)\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/pydantic/v1/main.py\", line 347, in __init__\n    raise validation_error\npydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI\n__root__\n  Did not find openai_api_key, please add an environment variable `OPENAI_API_KEY` which contains it, or pass `openai_api_key` as a named parameter. (type=value_error)", "event": "initialization_failed"}
+{"asctime": "2025-09-04 19:42:01,694", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:42:01,877", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:42:03,209", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:42:03,231", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:42:03,575", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:42:04,394", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:42:04,395", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:42:04,395", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:42:04,469", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:42:09,101", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:42:12,250", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: AI \ubaa8\ub378 \ud30c\uc77c(../../Data/government_support_vectordb.faiss)\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 28, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 62, in setup\n    raise FileNotFoundError(f\"AI \ubaa8\ub378 \ud30c\uc77c({self.vector_store_path})\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.\")\nFileNotFoundError: AI \ubaa8\ub378 \ud30c\uc77c(../../Data/government_support_vectordb.faiss)\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.", "event": "initialization_failed"}
+{"asctime": "2025-09-04 19:43:38,150", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:43:38,315", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:43:40,165", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:43:40,231", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:43:40,522", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 19:43:41,443", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:43:41,444", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:43:41,444", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:43:41,530", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:43:46,124", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:43:49,604", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 19:43:49,652", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 19:43:49,680", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 19:43:59,600", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 19:44:03,441", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:44:04,818", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:44:05,745", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 19:44:05,747", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 19:44:05,747", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 19:44:05,802", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 19:44:10,304", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 19:44:13,444", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 19:44:13,492", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 19:44:13,520", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:01:39,844", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "string", "message_type": "string", "message_length": 4}
+{"asctime": "2025-09-04 20:01:39,845", "name": "api.chat", "levelname": "ERROR", "message": "\ucc44\ud305 \ucc98\ub9ac \uc911 \uc608\uc678 \ubc1c\uc0dd: BizGoRAG.ask() missing 1 required positional argument: 'session_id'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/chat.py\", line 46, in chat_with_bizgo\n    ai_answer = rag_system.ask(request.message)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: BizGoRAG.ask() missing 1 required positional argument: 'session_id'", "session_id": "string"}
+{"asctime": "2025-09-04 20:02:04,543", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:02:12,840", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:02:16,606", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:02:18,114", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:02:19,044", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:02:19,046", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:02:19,046", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:02:19,081", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:02:24,373", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:02:28,369", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:02:28,408", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:02:28,435", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:02:47,437", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "string", "message_type": "string", "message_length": 2}
+{"asctime": "2025-09-04 20:02:47,439", "name": "api.chat", "levelname": "ERROR", "message": "\ucc44\ud305 \ucc98\ub9ac \uc911 \uc608\uc678 \ubc1c\uc0dd: BizGoRAG.ask() missing 1 required positional argument: 'session_id'", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/chat.py\", line 46, in chat_with_bizgo\n    ai_answer = rag_system.ask(request.message)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: BizGoRAG.ask() missing 1 required positional argument: 'session_id'", "session_id": "string"}
+{"asctime": "2025-09-04 20:05:23,148", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:05:23,343", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:05:25,317", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:05:25,449", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:05:25,680", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:05:26,657", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:05:26,658", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:05:26,658", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:05:26,747", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:05:31,335", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:05:35,620", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:05:35,658", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:05:35,684", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:07:01,640", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:07:04,186", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:07:05,584", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:07:06,526", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:07:06,527", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:07:06,527", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:07:06,574", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:07:11,225", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:07:15,092", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:07:15,129", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:07:15,154", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:13:49,913", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-f8b0477e-db74-408f-84d4-b11c548d710f", "message_type": "chat", "message_length": 5}
+{"asctime": "2025-09-04 20:13:51,336", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:13:51,355", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-f8b0477e-db74-408f-84d4-b11c548d710f", "response_length": 18}
+{"asctime": "2025-09-04 20:14:31,331", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-0333badc-5964-4487-873c-d2c5e764ad8f", "message_type": "chat", "message_length": 16}
+{"asctime": "2025-09-04 20:14:33,958", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:14:33,961", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-0333badc-5964-4487-873c-d2c5e764ad8f", "response_length": 240}
+{"asctime": "2025-09-04 20:17:08,408", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-70684172-8e64-4159-9593-d2c1725267de", "message_type": "chat", "message_length": 16}
+{"asctime": "2025-09-04 20:17:09,922", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:17:09,925", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-70684172-8e64-4159-9593-d2c1725267de", "response_length": 195}
+{"asctime": "2025-09-04 20:17:54,439", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-70684172-8e64-4159-9593-d2c1725267de", "message_type": "chat", "message_length": 21}
+{"asctime": "2025-09-04 20:17:55,214", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:17:57,573", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:17:57,577", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-70684172-8e64-4159-9593-d2c1725267de", "response_length": 155}
+{"asctime": "2025-09-04 20:26:38,999", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:26:39,140", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:26:41,023", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:26:41,071", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:26:42,435", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:26:42,437", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:26:42,437", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:26:42,502", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:26:47,431", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:26:49,856", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:26:51,207", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:26:51,243", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:26:51,267", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:26:51,471", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:26:52,593", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:26:52,635", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:26:53,736", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:26:53,737", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:26:53,737", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:26:53,849", "name": "watchfiles.main", "levelname": "INFO", "message": "7 changes detected"}
+{"asctime": "2025-09-04 20:26:58,085", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:26:58,288", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:27:01,696", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:27:01,718", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:27:01,741", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:27:01,943", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:27:03,009", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:27:03,053", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:27:04,175", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:27:04,177", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:27:04,177", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:27:04,263", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:27:08,251", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:27:11,620", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:27:11,640", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:27:11,663", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:31:26,535", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:31:26,684", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:31:28,164", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:31:28,181", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:31:29,327", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:31:29,329", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:31:29,330", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:31:29,408", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:31:34,061", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:31:37,761", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:31:37,782", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:31:37,807", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:31:47,910", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:31:48,036", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:31:49,627", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:31:49,699", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:31:50,855", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:31:50,857", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:31:50,857", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:31:50,896", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:31:55,388", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:31:58,797", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:31:58,818", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:31:58,841", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:32:04,264", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:32:04,407", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:32:05,876", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:32:05,995", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:07,336", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:07,338", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:32:07,338", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:32:07,425", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:32:11,909", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:32:15,229", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:32:15,250", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:32:15,274", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:32:21,148", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:32:21,252", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:32:22,519", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:22,524", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:32:23,687", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:23,689", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:32:23,689", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:32:23,742", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:32:28,329", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:32:28,755", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:32:31,616", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:32:31,639", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:32:31,663", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:32:31,866", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:32:33,009", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:33,039", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:32:34,150", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:34,152", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:32:34,152", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:32:34,206", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:32:38,351", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:32:39,284", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:32:41,735", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:32:41,758", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:32:41,781", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:32:41,984", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:32:43,164", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:43,204", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:32:44,347", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:32:44,349", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:32:44,349", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:32:44,439", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:32:48,644", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:32:52,041", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:32:52,062", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:32:52,085", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:34:44,068", "name": "api.business_plan", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc694\uccad: \uc0ac\uc5c5\uac1c\uc694"}
+{"asctime": "2025-09-04 20:34:46,536", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:34:46,552", "name": "api.business_plan", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \ucd08\uc548 \uc0dd\uc131 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:35:46,955", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:35:47,114", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:35:48,804", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:35:48,969", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:35:50,320", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:35:50,322", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:35:50,322", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:35:50,387", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:35:54,661", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:35:55,332", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:35:58,650", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:35:58,670", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:35:58,697", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:35:58,900", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:36:00,654", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:36:00,694", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:36:01,505", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:36:01,801", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:36:01,865", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:36:03,032", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:36:03,034", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:36:03,034", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:36:03,147", "name": "watchfiles.main", "levelname": "INFO", "message": "7 changes detected"}
+{"asctime": "2025-09-04 20:36:07,136", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:36:10,800", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:36:10,840", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:36:10,865", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:38:42,795", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: IT \uc9c0\uc6d0\uc0ac\uc5c5 \ucc3e\uc544\uc918..."}
+{"asctime": "2025-09-04 20:38:42,795", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: search"}
+{"asctime": "2025-09-04 20:39:42,208", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc368\uc918..."}
+{"asctime": "2025-09-04 20:39:42,209", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: business_plan"}
+{"asctime": "2025-09-04 20:39:44,250", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:41:13,555", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:41:13,698", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:41:15,399", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:41:15,561", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:41:16,822", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:41:16,824", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:41:16,825", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:41:16,893", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-04 20:41:21,515", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:41:25,324", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:41:25,345", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:41:25,367", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:41:56,666", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc368\uc918..."}
+{"asctime": "2025-09-04 20:41:56,666", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: business_plan"}
+{"asctime": "2025-09-04 20:42:05,830", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 20:45:01,302", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-04 20:45:01,455", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:45:03,145", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:45:03,267", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:45:04,501", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:45:04,503", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:45:04,503", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:45:04,586", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:45:09,282", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:45:12,652", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:45:12,691", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:45:12,716", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:46:10,236", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:46:10,370", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-04 20:46:11,463", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:46:11,476", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:46:12,692", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-04 20:46:12,694", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-04 20:46:12,694", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-04 20:46:12,770", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-04 20:46:17,416", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-04 20:46:20,788", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-04 20:46:20,828", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-04 20:46:20,891", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-04 20:58:45,027", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: it \uc9c0\uc6d0\uc0ac\uc5c5 \ucc3e\uc544\uc918..."}
+{"asctime": "2025-09-04 20:58:45,030", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: search"}
+{"asctime": "2025-09-04 21:22:31,575", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc791\uc131\ud558\uc9c0..."}
+{"asctime": "2025-09-04 21:22:31,576", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: business_plan"}
+{"asctime": "2025-09-04 21:22:33,287", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:23:44,516", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: it \uc9c0\uc6d0\uc0ac\uc5c5 \ucc3e\uc544\uc918..."}
+{"asctime": "2025-09-04 21:23:44,517", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: search"}
+{"asctime": "2025-09-04 21:23:51,677", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: \ub9de\ucda4\ud615 \ucd94\ucc9c \ubc1b\uae30..."}
+{"asctime": "2025-09-04 21:23:51,677", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: recommendation"}
+{"asctime": "2025-09-04 21:23:56,903", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:24:18,817", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: \uc0c1\uc138 \uc815\ubcf4 \ud655\uc778..."}
+{"asctime": "2025-09-04 21:24:18,817", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: general_chat"}
+{"asctime": "2025-09-04 21:24:20,236", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:24:21,147", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:25:00,974", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: ai \uc0ac\uc5c5..."}
+{"asctime": "2025-09-04 21:25:00,975", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: recommendation"}
+{"asctime": "2025-09-04 21:25:02,634", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:25:03,251", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:25:13,751", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: \ub2e4\ub978 \ubd84\uc57c \ucd94\ucc9c\ubc1b\uae30..."}
+{"asctime": "2025-09-04 21:25:13,751", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: recommendation"}
+{"asctime": "2025-09-04 21:25:14,775", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:25:16,886", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:25:26,981", "name": "api.unified_chat", "levelname": "INFO", "message": "\ud1b5\ud569 \ucc57\ubd07 \uc694\uccad: \uc218\ucd9c \uad00\ub828 \uc0ac\uc5c5..."}
+{"asctime": "2025-09-04 21:25:26,982", "name": "api.unified_chat", "levelname": "INFO", "message": "\ubd84\uc11d\ub41c \uc758\ub3c4: recommendation"}
+{"asctime": "2025-09-04 21:25:28,915", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-04 21:25:29,932", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-05 09:22:56,895", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-05 09:22:57,027", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:23:00,026", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:23:00,697", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:23:02,111", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:23:02,113", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:23:02,113", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:23:02,173", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:23:03,024", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:23:08,623", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:23:12,787", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:23:12,826", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:23:12,855", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:23:13,058", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:23:14,081", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:23:14,111", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:23:15,262", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:23:15,264", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:23:15,265", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:23:15,345", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:23:19,595", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:23:22,876", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:23:22,896", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:23:22,922", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:23:26,511", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:23:26,667", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:23:28,097", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:23:28,108", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:23:29,247", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:23:29,249", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:23:29,249", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:23:29,317", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:23:33,643", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:23:37,080", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:23:37,102", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:23:37,127", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:24:09,529", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:24:09,674", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:24:10,924", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:24:10,934", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:24:12,221", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:24:12,223", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:24:12,223", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:24:12,299", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:24:17,111", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:24:20,394", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:24:20,415", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:24:20,442", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:24:27,414", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:24:27,519", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:24:28,675", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:24:28,762", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:24:29,988", "name": "api.agent_chat", "levelname": "ERROR", "message": "LLM\uc774 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."}
+{"asctime": "2025-09-05 09:24:30,071", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:24:30,073", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:24:30,073", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:24:30,154", "name": "watchfiles.main", "levelname": "INFO", "message": "14 changes detected"}
+{"asctime": "2025-09-05 09:24:34,663", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:24:35,189", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:24:38,768", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:24:38,800", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:24:38,827", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:24:39,029", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:24:40,208", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:24:40,251", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:24:41,107", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:24:41,439", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:24:41,501", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:24:42,681", "name": "api.agent_chat", "levelname": "ERROR", "message": "LLM\uc774 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."}
+{"asctime": "2025-09-05 09:24:42,683", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:24:42,766", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:24:42,768", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:24:42,769", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:24:43,041", "name": "watchfiles.main", "levelname": "INFO", "message": "4 changes detected"}
+{"asctime": "2025-09-05 09:24:47,392", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:24:51,199", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:24:51,239", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:24:51,266", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:25:11,781", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:25:11,995", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:25:13,184", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:25:13,207", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:25:14,668", "name": "api.agent_chat", "levelname": "ERROR", "message": "LLM\uc774 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."}
+{"asctime": "2025-09-05 09:25:14,718", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:25:14,753", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:25:14,754", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:25:14,765", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:25:19,322", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:25:19,369", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:25:20,588", "name": "api.agent_chat", "levelname": "ERROR", "message": "LLM\uc774 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."}
+{"asctime": "2025-09-05 09:25:20,721", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:25:22,947", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:25:22,968", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:25:22,993", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:26:17,084", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:26:18,296", "name": "api.agent_chat", "levelname": "ERROR", "message": "LLM\uc774 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."}
+{"asctime": "2025-09-05 09:26:18,606", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:26:19,537", "name": "api.agent_chat", "levelname": "ERROR", "message": "LLM\uc774 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."}
+{"asctime": "2025-09-05 09:26:19,588", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:26:19,591", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:26:19,592", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:26:19,622", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:26:24,883", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:26:29,682", "name": "main", "levelname": "ERROR", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2e4\ud328: The de-serialization relies loading a pickle file. Pickle files can be modified to deliver a malicious payload that results in execution of arbitrary code on your machine.You will need to set `allow_dangerous_deserialization` to `True` to enable deserialization. If you do this, make sure that you trust the source of the data. For example, if you are loading a file that you created, and know that no one else has modified the file, then this is safe to do. Do not set this to `True` if you are loading a file from an untrusted source (e.g., some random site on the internet.).", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/main.py\", line 31, in lifespan\n    rag_system.setup() # Vector DB \ub85c\ub4dc\n    ^^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/services/rag_service.py\", line 56, in setup\n    self.vector_store = FAISS.load_local(\n                        ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/.venv/lib/python3.11/site-packages/langchain_community/vectorstores/faiss.py\", line 1186, in load_local\n    raise ValueError(\nValueError: The de-serialization relies loading a pickle file. Pickle files can be modified to deliver a malicious payload that results in execution of arbitrary code on your machine.You will need to set `allow_dangerous_deserialization` to `True` to enable deserialization. If you do this, make sure that you trust the source of the data. For example, if you are loading a file that you created, and know that no one else has modified the file, then this is safe to do. Do not set this to `True` if you are loading a file from an untrusted source (e.g., some random site on the internet.).", "event": "initialization_failed"}
+{"asctime": "2025-09-05 09:26:32,573", "name": "api.agent_chat", "levelname": "INFO", "message": "Agent \ucc57\ubd07 \uc694\uccad: AI \uad00\ub828 \uc9c0\uc6d0\uc0ac\uc5c5 \uc54c\ub824\uc918...", "session_id": "agent-session-6d6762ca-d356-41ad-aa5d-56bedefc8c01"}
+{"asctime": "2025-09-05 09:26:32,573", "name": "api.agent_chat", "levelname": "ERROR", "message": "Agent \ucc57\ubd07 \ucc98\ub9ac \uc911 \uc624\ub958: ", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 190, in agent_chat_endpoint\n    result = bizgo_agent.chat(\n             ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 121, in chat\n    raise HTTPException(status_code=503, detail=\"Agent\uac00 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4.\")\nfastapi.exceptions.HTTPException"}
+{"asctime": "2025-09-05 09:26:32,575", "name": "api.agent_chat", "levelname": "INFO", "message": "Agent \ucc57\ubd07 \uc694\uccad: \uc6b0\ub9ac \ud68c\uc0ac\uc5d0 \ub9de\ub294 \uc9c0\uc6d0\uc0ac\uc5c5 \ucd94\ucc9c\ud574\uc918...", "session_id": "agent-session-748c6181-a36f-4fb4-b66b-02918b2b0147"}
+{"asctime": "2025-09-05 09:26:32,575", "name": "api.agent_chat", "levelname": "ERROR", "message": "Agent \ucc57\ubd07 \ucc98\ub9ac \uc911 \uc624\ub958: ", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 190, in agent_chat_endpoint\n    result = bizgo_agent.chat(\n             ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 121, in chat\n    raise HTTPException(status_code=503, detail=\"Agent\uac00 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4.\")\nfastapi.exceptions.HTTPException"}
+{"asctime": "2025-09-05 09:26:32,577", "name": "api.agent_chat", "levelname": "INFO", "message": "Agent \ucc57\ubd07 \uc694\uccad: AI \uae30\uc220\uac1c\ubc1c \uc9c0\uc6d0\uc0ac\uc5c5\uc73c\ub85c \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc368\uc918...", "session_id": "agent-session-b2357329-6aa1-4bb3-b273-065ce1aa735f"}
+{"asctime": "2025-09-05 09:26:32,577", "name": "api.agent_chat", "levelname": "ERROR", "message": "Agent \ucc57\ubd07 \ucc98\ub9ac \uc911 \uc624\ub958: ", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 190, in agent_chat_endpoint\n    result = bizgo_agent.chat(\n             ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 121, in chat\n    raise HTTPException(status_code=503, detail=\"Agent\uac00 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4.\")\nfastapi.exceptions.HTTPException"}
+{"asctime": "2025-09-05 09:26:32,578", "name": "api.agent_chat", "levelname": "INFO", "message": "Agent \ucc57\ubd07 \uc694\uccad: \uc2a4\ub9c8\ud2b8\ud329\ud1a0\ub9ac \uc0ac\uc5c5 \ucc3e\uc544\uc11c \ucd94\ucc9c\ud574\uc918...", "session_id": "agent-session-b7b394a4-320c-4704-94cb-6f2597c8d754"}
+{"asctime": "2025-09-05 09:26:32,578", "name": "api.agent_chat", "levelname": "ERROR", "message": "Agent \ucc57\ubd07 \ucc98\ub9ac \uc911 \uc624\ub958: ", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 190, in agent_chat_endpoint\n    result = bizgo_agent.chat(\n             ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 121, in chat\n    raise HTTPException(status_code=503, detail=\"Agent\uac00 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4.\")\nfastapi.exceptions.HTTPException"}
+{"asctime": "2025-09-05 09:26:32,580", "name": "api.agent_chat", "levelname": "INFO", "message": "Agent \ucc57\ubd07 \uc694\uccad: \uc548\ub155\ud558\uc138\uc694! \uc815\ubd80\uc9c0\uc6d0\uc0ac\uc5c5\uc5d0 \ub300\ud574 \uad81\uae08\ud569\ub2c8\ub2e4...", "session_id": "agent-session-4e58c3d2-4f8e-44e7-bffc-6cb6d478558a"}
+{"asctime": "2025-09-05 09:26:32,580", "name": "api.agent_chat", "levelname": "ERROR", "message": "Agent \ucc57\ubd07 \ucc98\ub9ac \uc911 \uc624\ub958: ", "exc_info": "Traceback (most recent call last):\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 190, in agent_chat_endpoint\n    result = bizgo_agent.chat(\n             ^^^^^^^^^^^^^^^^^\n  File \"/Users/simgeun-yeong/Projects/rag-projects/BizGO/backend/api/agent_chat.py\", line 121, in chat\n    raise HTTPException(status_code=503, detail=\"Agent\uac00 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4.\")\nfastapi.exceptions.HTTPException"}
+{"asctime": "2025-09-05 09:26:53,170", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:26:53,347", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:26:54,763", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:26:54,772", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:26:55,136", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:26:55,859", "name": "api.agent_chat", "levelname": "ERROR", "message": "LLM\uc774 \uc900\ube44\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4."}
+{"asctime": "2025-09-05 09:26:55,908", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:26:55,910", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:26:55,910", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:26:55,978", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:27:00,685", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:27:00,796", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:27:04,344", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:27:04,385", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:27:04,415", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:27:04,618", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 09:27:05,656", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:27:05,696", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:27:06,654", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:27:06,803", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:27:06,805", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:27:06,806", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:27:07,018", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:27:09,505", "name": "watchfiles.main", "levelname": "INFO", "message": "3 changes detected"}
+{"asctime": "2025-09-05 09:27:11,492", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:31:22,778", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:31:24,267", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:31:25,296", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-05 09:31:25,299", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-05 09:31:25,299", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-05 09:31:25,363", "name": "watchfiles.main", "levelname": "INFO", "message": "1 change detected"}
+{"asctime": "2025-09-05 09:31:30,782", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-05 09:31:34,500", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-05 09:31:34,538", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-05 09:31:34,567", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:32:05,933", "name": "api.agent_chat", "levelname": "INFO", "message": "Agent \ucc57\ubd07 \uc694\uccad: it \uc0ac\uc5c5 \uc880 \uc54c\ub824\uc918...", "session_id": "string"}
+{"asctime": "2025-09-05 09:32:05,959", "name": "api.agent_chat", "levelname": "INFO", "message": "BizGO Agent \uc124\uc815 \uc644\ub8cc"}
+{"asctime": "2025-09-05 09:32:05,960", "name": "langchain_core.callbacks.manager", "levelname": "WARNING", "message": "Error in StdOutCallbackHandler.on_chain_start callback: AttributeError(\"'NoneType' object has no attribute 'get'\")"}
+{"asctime": "2025-09-05 09:32:06,980", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-05 09:32:07,192", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: IT, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-05 09:32:07,997", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-05 09:32:16,215", "name": "api.agent_chat", "levelname": "INFO", "message": "Agent \uc751\ub2f5 \uc644\ub8cc", "session_id": "string"}
+{"asctime": "2025-09-05 09:32:30,476", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-05 14:39:01,305", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 08:59:50,451", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:18:56,895", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:22:12,793", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:22:14,376", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:22:15,219", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:22:15,222", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-19 11:22:15,222", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-19 11:22:30,332", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-19 11:22:34,179", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-19 11:22:34,379", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-19 11:22:34,552", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-19 11:28:03,441", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-3d70b515-b60d-4098-baeb-84eff1c26832", "message_type": "chat", "message_length": 31}
+{"asctime": "2025-09-19 11:28:08,404", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:28:08,489", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-3d70b515-b60d-4098-baeb-84eff1c26832", "response_length": 302}
+{"asctime": "2025-09-19 11:28:40,604", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-722f0ac9-9dbf-4300-bcde-ec8ee1a7b79d", "message_type": "chat", "message_length": 18}
+{"asctime": "2025-09-19 11:28:44,166", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:28:44,187", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-722f0ac9-9dbf-4300-bcde-ec8ee1a7b79d", "response_length": 332}
+{"asctime": "2025-09-19 11:29:29,165", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-f721c8a2-553d-4392-ba1a-cf86d41ea598", "message_type": "chat", "message_length": 42}
+{"asctime": "2025-09-19 11:29:32,180", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:29:32,200", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-f721c8a2-553d-4392-ba1a-cf86d41ea598", "response_length": 175}
+{"asctime": "2025-09-19 11:32:04,705", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-19 11:34:37,021", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:34:38,423", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:34:39,369", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:34:39,372", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-19 11:34:39,372", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-19 11:34:44,627", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-19 11:34:49,174", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-19 11:34:49,226", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-19 11:34:49,256", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-19 11:35:37,787", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-ea04ce8c-9c62-4a4c-b956-7e328b5ab523", "message_type": "chat", "message_length": 20}
+{"asctime": "2025-09-19 11:35:40,756", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:35:40,786", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-ea04ce8c-9c62-4a4c-b956-7e328b5ab523", "response_length": 201}
+{"asctime": "2025-09-19 11:36:04,445", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-91af9afd-a406-46c6-9cf5-1c7a0e04ffb5", "message_type": "chat", "message_length": 23}
+{"asctime": "2025-09-19 11:36:08,021", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:36:08,031", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-91af9afd-a406-46c6-9cf5-1c7a0e04ffb5", "response_length": 399}
+{"asctime": "2025-09-19 11:36:45,847", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-176c82ae-f795-4016-b9ed-335784d435ef", "message_type": "chat", "message_length": 22}
+{"asctime": "2025-09-19 11:36:47,349", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:36:47,358", "name": "api.chat", "levelname": "INFO", "message": "AI \ub2f5\ubcc0 \uc0dd\uc131 \uc644\ub8cc", "session_id": "new-session-176c82ae-f795-4016-b9ed-335784d435ef", "response_length": 177}
+{"asctime": "2025-09-19 11:38:19,728", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-19 11:38:21,939", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:38:23,283", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:38:23,287", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-19 11:38:23,287", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-19 11:38:28,907", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-19 11:38:32,856", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-19 11:38:32,912", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-19 11:38:32,956", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-19 11:39:41,968", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-19 11:39:43,983", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:39:45,509", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:39:45,514", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-19 11:39:45,514", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-19 11:39:51,375", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-19 11:39:55,216", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-19 11:39:55,267", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-19 11:39:55,305", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-19 11:40:30,494", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-19 11:40:35,124", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:40:36,524", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:40:37,451", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:40:37,454", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-19 11:40:37,454", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-19 11:40:42,534", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-19 11:40:46,565", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-19 11:40:46,634", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-19 11:40:46,695", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-19 11:40:49,876", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-1da3d2f5-f182-4f87-9667-a35e3fd4b5b2", "message_type": "chat", "message_length": 16}
+{"asctime": "2025-09-19 11:40:50,007", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: AI \uae30\uc220\uac1c\ubc1c \uc9c0\uc6d0\uc0ac\uc5c5 \uc54c\ub824\uc918, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:40:50,007", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-1da3d2f5-f182-4f87-9667-a35e3fd4b5b2", "response_length": 2368}
+{"asctime": "2025-09-19 11:42:10,729", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-586e1254-d9a7-4a2c-bac4-dcb14e8270f4", "message_type": "chat", "message_length": 26}
+{"asctime": "2025-09-19 11:42:12,324", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:42:12,339", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc77c\ubc18 \ub300\ud654 \ucc98\ub9ac \uc644\ub8cc: IT \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uac1c\ubc1c   \uc911\uc18c\uae30\uc5c5|AI \uae30\uc220\uac1c\ubc1c..."}
+{"asctime": "2025-09-19 11:42:12,339", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-586e1254-d9a7-4a2c-bac4-dcb14e8270f4", "response_length": 453}
+{"asctime": "2025-09-19 11:42:51,903", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-d7fed910-3320-416c-9167-7dbbcb638e30", "message_type": "chat", "message_length": 33}
+{"asctime": "2025-09-19 11:42:53,457", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:42:53,460", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc77c\ubc18 \ub300\ud654 \ucc98\ub9ac \uc644\ub8cc: \ub098\ub294 \ud604\uc7ac 5\uba85\uc758 \uc778\uc6d0\uc73c\ub85c ai \uc5b4\ud50c\ub9ac\ucf00\uc774\uc158 \uac1c\ubc1c\ud558\uace0 ..."}
+{"asctime": "2025-09-19 11:42:53,460", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-d7fed910-3320-416c-9167-7dbbcb638e30", "response_length": 174}
+{"asctime": "2025-09-19 11:43:23,426", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-7f8fd1e6-3132-4d02-afa6-0dc7829b3c8a", "message_type": "chat", "message_length": 16}
+{"asctime": "2025-09-19 11:43:24,999", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:43:25,001", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc77c\ubc18 \ub300\ud654 \ucc98\ub9ac \uc644\ub8cc: IT \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uac1c\ubc1c \uc911\uc18c\uae30\uc5c5..."}
+{"asctime": "2025-09-19 11:43:25,001", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-7f8fd1e6-3132-4d02-afa6-0dc7829b3c8a", "response_length": 99}
+{"asctime": "2025-09-19 11:43:34,807", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-74f9f600-58bf-4152-a14b-cdec0f6c4b28", "message_type": "chat", "message_length": 11}
+{"asctime": "2025-09-19 11:43:35,680", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:43:35,683", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc77c\ubc18 \ub300\ud654 \ucc98\ub9ac \uc644\ub8cc: IT \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uac1c\ubc1c..."}
+{"asctime": "2025-09-19 11:43:35,683", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-74f9f600-58bf-4152-a14b-cdec0f6c4b28", "response_length": 237}
+{"asctime": "2025-09-19 11:44:49,366", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-58c76ccb-8325-41a1-8b73-2260dd02e8ae", "message_type": "chat", "message_length": 16}
+{"asctime": "2025-09-19 11:44:49,427", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: AI \uae30\uc220\uac1c\ubc1c \uc9c0\uc6d0\uc0ac\uc5c5 \uc54c\ub824\uc918, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:44:49,427", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-58c76ccb-8325-41a1-8b73-2260dd02e8ae", "response_length": 2368}
+{"asctime": "2025-09-19 11:45:10,640", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-db0e3a2d-4d23-4202-ae22-4ce29ec53931", "message_type": "chat", "message_length": 43}
+{"asctime": "2025-09-19 11:45:11,484", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:45:11,486", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc77c\ubc18 \ub300\ud654 \ucc98\ub9ac \uc644\ub8cc: [\uc11c\uc6b8] 2025\ub144 \uc11c\uc6b8 AI \ud5c8\ube0c\u318d\ub3d9\uc6d0\uc0b0\uc5c5 \uc624\ud508\uc774\ub178\ubca0..."}
+{"asctime": "2025-09-19 11:45:11,486", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-db0e3a2d-4d23-4202-ae22-4ce29ec53931", "response_length": 320}
+{"asctime": "2025-09-19 11:45:44,923", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-ef4c4b40-6495-4e9f-a43e-7e1f34c5cfed", "message_type": "chat", "message_length": 23}
+{"asctime": "2025-09-19 11:45:51,631", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:45:51,635", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\ub9de\ucda4\ud615 \ucd94\ucc9c \uc644\ub8cc: \uc81c\uc870\uc5c5 \uc2a4\ud0c0\ud2b8\uc5c5"}
+{"asctime": "2025-09-19 11:45:51,635", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: personalized_recommendation", "session_id": "new-session-ef4c4b40-6495-4e9f-a43e-7e1f34c5cfed", "response_length": 921}
+{"asctime": "2025-09-19 11:46:23,123", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-8e0d2368-926c-4424-b996-eb2663c40fd2", "message_type": "chat", "message_length": 24}
+{"asctime": "2025-09-19 11:46:30,341", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:46:30,344", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: \ucc3d\uc5c5\uc9c0\uc6d0\uc0ac\uc5c5, \uc139\uc158: \uc0ac\uc5c5\uac1c\uc694    \uc791\uc131\ud574\uc918"}
+{"asctime": "2025-09-19 11:46:30,344", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-8e0d2368-926c-4424-b996-eb2663c40fd2", "response_length": 938}
+{"asctime": "2025-09-19 11:47:06,892", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}
+{"asctime": "2025-09-19 11:47:09,798", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:47:10,860", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:47:11,553", "name": "root", "levelname": "INFO", "message": "\ub85c\uae45 \uc2dc\uc2a4\ud15c\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4", "log_level": "INFO"}
+{"asctime": "2025-09-19 11:47:11,555", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc2dc\uc791", "event": "server_startup"}
+{"asctime": "2025-09-19 11:47:11,555", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \ucd08\uae30\ud654 \uc2dc\uc791"}
+{"asctime": "2025-09-19 11:47:16,060", "name": "sentence_transformers.SentenceTransformer", "levelname": "INFO", "message": "Load pretrained SentenceTransformer: jhgan/ko-sbert-nli"}
+{"asctime": "2025-09-19 11:47:19,549", "name": "faiss.loader", "levelname": "INFO", "message": "Loading faiss."}
+{"asctime": "2025-09-19 11:47:19,579", "name": "faiss.loader", "levelname": "INFO", "message": "Successfully loaded faiss."}
+{"asctime": "2025-09-19 11:47:19,602", "name": "main", "levelname": "INFO", "message": "RAG \uc2dc\uc2a4\ud15c \uc900\ube44 \uc644\ub8cc"}
+{"asctime": "2025-09-19 11:47:28,538", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-df503da0-cc98-4268-b3df-a206cbc9dcb8", "message_type": "chat", "message_length": 10}
+{"asctime": "2025-09-19 11:47:28,619", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: AI \uac1c\ubc1c \uc9c0\uc6d0\uc0ac\uc5c5, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:47:28,619", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-df503da0-cc98-4268-b3df-a206cbc9dcb8", "response_length": 2362}
+{"asctime": "2025-09-19 11:47:48,910", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-adf6ada9-ca87-4b1c-8608-9c4dd7512dd9", "message_type": "chat", "message_length": 26}
+{"asctime": "2025-09-19 11:47:53,810", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:47:53,825", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\ub9de\ucda4\ud615 \ucd94\ucc9c \uc644\ub8cc: IT \uac1c\ubc1c\ud68c\uc0ac 5\uba85"}
+{"asctime": "2025-09-19 11:47:53,825", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: personalized_recommendation", "session_id": "new-session-adf6ada9-ca87-4b1c-8608-9c4dd7512dd9", "response_length": 601}
+{"asctime": "2025-09-19 11:48:32,499", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-85cfcb77-e5f6-4c2f-babc-acab10669eeb", "message_type": "chat", "message_length": 33}
+{"asctime": "2025-09-19 11:48:33,332", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:48:33,340", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: AI \uae30\uc220\uac1c\ubc1c, \uc139\uc158: \uc0ac\uc5c5\uacc4\ud68d\uc11c   \uc368\uc918"}
+{"asctime": "2025-09-19 11:48:33,341", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-85cfcb77-e5f6-4c2f-babc-acab10669eeb", "response_length": 95}
+{"asctime": "2025-09-19 11:48:53,322", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-2b8b950c-cd45-4525-8441-73898a3fe747", "message_type": "chat", "message_length": 30}
+{"asctime": "2025-09-19 11:48:53,322", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-2b8b950c-cd45-4525-8441-73898a3fe747", "response_length": 78}
+{"asctime": "2025-09-19 11:49:06,373", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-68190ed1-ddf6-421b-bc94-91388b08f3b9", "message_type": "chat", "message_length": 28}
+{"asctime": "2025-09-19 11:49:07,491", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:49:11,738", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:49:11,741", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: AI \uae30\uc220\uac1c\ubc1c, \uc139\uc158: \uc0ac\uc5c5\uacc4\ud68d\uc11c"}
+{"asctime": "2025-09-19 11:49:11,742", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-68190ed1-ddf6-421b-bc94-91388b08f3b9", "response_length": 458}
+{"asctime": "2025-09-19 11:49:29,772", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-c587efe9-b0d8-4b73-8676-ece0a5f1c805", "message_type": "chat", "message_length": 28}
+{"asctime": "2025-09-19 11:49:31,200", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:49:34,693", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:49:34,695", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: AI \uae30\uc220\uac1c\ubc1c, \uc139\uc158: \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc368\uc918"}
+{"asctime": "2025-09-19 11:49:34,695", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-c587efe9-b0d8-4b73-8676-ece0a5f1c805", "response_length": 522}
+{"asctime": "2025-09-19 11:50:05,788", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-31570579-bd57-4dfe-ae22-34f41cae85ad", "message_type": "chat", "message_length": 31}
+{"asctime": "2025-09-19 11:50:06,884", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:50:08,139", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 503 Service Unavailable\""}
+{"asctime": "2025-09-19 11:50:08,140", "name": "openai._base_client", "levelname": "INFO", "message": "Retrying request to /chat/completions in 0.467546 seconds"}
+{"asctime": "2025-09-19 11:50:09,388", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:50:09,389", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: AI \uae30\uc220\uac1c\ubc1c, \uc139\uc158: \uc804\uccb4 \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc368\uc918"}
+{"asctime": "2025-09-19 11:50:09,389", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-31570579-bd57-4dfe-ae22-34f41cae85ad", "response_length": 43}
+{"asctime": "2025-09-19 11:50:25,194", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-f3a0f7af-c655-4788-817e-c47b9dfc5a25", "message_type": "chat", "message_length": 28}
+{"asctime": "2025-09-19 11:50:25,977", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:50:28,197", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:50:28,204", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: AI \uae30\uc220\uac1c\ubc1c, \uc139\uc158: \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc368\uc918"}
+{"asctime": "2025-09-19 11:50:28,205", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-f3a0f7af-c655-4788-817e-c47b9dfc5a25", "response_length": 251}
+{"asctime": "2025-09-19 11:50:59,230", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-d3c16a8c-9a73-4078-801d-6b21867a29e1", "message_type": "chat", "message_length": 75}
+{"asctime": "2025-09-19 11:50:59,231", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-d3c16a8c-9a73-4078-801d-6b21867a29e1", "response_length": 78}
+{"asctime": "2025-09-19 11:51:38,689", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-7e6f5c6b-07fb-4cb2-911d-319c21dff3cc", "message_type": "chat", "message_length": 32}
+{"asctime": "2025-09-19 11:51:38,759", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: IT \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uac1c\ubc1c \uc911\uc18c\uae30\uc5c5|AI \uae30\uc220\uac1c\ubc1c \uc9c0\uc6d0\uc0ac\uc5c5|\uc804\uccb4, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:51:38,759", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-7e6f5c6b-07fb-4cb2-911d-319c21dff3cc", "response_length": 2291}
+{"asctime": "2025-09-19 11:52:19,390", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-f271303a-f73f-4d8e-85a9-cebc2f08fc9a", "message_type": "chat", "message_length": 13}
+{"asctime": "2025-09-19 11:52:20,360", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:52:20,364", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc77c\ubc18 \ub300\ud654 \ucc98\ub9ac \uc644\ub8cc: it \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uc911\uc18c\uae30\uc5c5..."}
+{"asctime": "2025-09-19 11:52:20,364", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: general_chat", "session_id": "new-session-f271303a-f73f-4d8e-85a9-cebc2f08fc9a", "response_length": 75}
+{"asctime": "2025-09-19 11:52:43,037", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-8c29e4ec-a461-4356-82ff-1aa9259c879a", "message_type": "chat", "message_length": 55}
+{"asctime": "2025-09-19 11:52:43,091", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: it \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uc911\uc18c\uae30\uc5c5|2025\ub144 \uacfc\ud559\uae30\uc220\uc815\ubcf4\ud1b5\uc2e0\ubd80 AI\ubaa8\ub378 \ub9de\ucda4\ud615 \uc124\uacc4\uc9c0\uc6d0 \uc0ac\uc5c5 \ucd94\uac00 \ubaa8\uc9d1 \uacf5\uace0, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:52:43,092", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-8c29e4ec-a461-4356-82ff-1aa9259c879a", "response_length": 2443}
+{"asctime": "2025-09-19 11:53:47,626", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-6fbf5458-7ec7-4e11-91be-70a7f0496c7a", "message_type": "chat", "message_length": 48}
+{"asctime": "2025-09-19 11:53:47,683", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: 2025\ub144 AI \ubaa8\ub378\uc744 \ud65c\uc6a9\ud55c \ud56d\uccb4 \ubc14\uc774\uc624\ubca0\ud130 \uac1c\ubc1c \ubc0f \uc2e4\uc99d\uc0ac\uc5c5 \uc2e0\uaddc\uc9c0\uc6d0 \ub300\uc0c1\uacfc\uc81c \uacf5\uace0, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:53:47,683", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-6fbf5458-7ec7-4e11-91be-70a7f0496c7a", "response_length": 2433}
+{"asctime": "2025-09-19 11:53:56,907", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-9be335d9-52d1-4748-8af6-d7ca9f0950e6", "message_type": "chat", "message_length": 56}
+{"asctime": "2025-09-19 11:54:05,522", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:54:05,527", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: \uc0ac\uc5c5\uacc4\ud68d\uc11c\uc368\uc918, \uc139\uc158: \uc804\uccb4"}
+{"asctime": "2025-09-19 11:54:05,527", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-9be335d9-52d1-4748-8af6-d7ca9f0950e6", "response_length": 1029}
+{"asctime": "2025-09-19 11:55:14,281", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-d52b6d9e-448c-48a0-b88a-1edc4d7d5352", "message_type": "chat", "message_length": 20}
+{"asctime": "2025-09-19 11:55:14,374", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: AI\ubaa8\ub378 \ub9de\ucda4\ud615 \uc124\uacc4\uc9c0\uc6d0 \uc0ac\uc5c5 \uc54c\ub824\uc918, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:55:14,375", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-d52b6d9e-448c-48a0-b88a-1edc4d7d5352", "response_length": 2280}
+{"asctime": "2025-09-19 11:55:34,846", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-82f1c242-eed8-41cd-805a-d90a6ba2bce8", "message_type": "chat", "message_length": 43}
+{"asctime": "2025-09-19 11:55:34,904", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: 5\uba85 \uaddc\ubaa8 IT \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uac1c\ubc1c\ud68c\uc0ac|AI\ubaa8\ub378 \ub9de\ucda4\ud615 \uc124\uacc4\uc9c0\uc6d0   \uc0ac\uc5c5|\uc0ac\uc5c5\uac1c\uc694, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:55:34,904", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-82f1c242-eed8-41cd-805a-d90a6ba2bce8", "response_length": 2328}
+{"asctime": "2025-09-19 11:55:45,176", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-5f1cf389-13cf-41dd-bb6e-035ce6838d06", "message_type": "chat", "message_length": 34}
+{"asctime": "2025-09-19 11:55:45,226", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: AI \uc5b4\ud50c\ub9ac\ucf00\uc774\uc158 \uac1c\ubc1c \uc911\uc18c\uae30\uc5c5|AI\ubaa8\ub378 \ub9de\ucda4\ud615 \uc124\uacc4\uc9c0\uc6d0|\uc804\uccb4, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:55:45,226", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-5f1cf389-13cf-41dd-bb6e-035ce6838d06", "response_length": 2332}
+{"asctime": "2025-09-19 11:56:00,453", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-6a0b01b6-81af-42fd-9f0c-9b255cbcf6e8", "message_type": "chat", "message_length": 50}
+{"asctime": "2025-09-19 11:56:00,526", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc9c0\uc6d0\uc0ac\uc5c5 \uac80\uc0c9 \uc644\ub8cc: IT \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ud68c\uc0ac|2025\ub144 \uacfc\ud559\uae30\uc220\uc815\ubcf4\ud1b5\uc2e0\ubd80 AI\ubaa8\ub378 \ub9de\ucda4\ud615    \uc124\uacc4\uc9c0\uc6d0 \uc0ac\uc5c5|\uc804\uccb4, \uacb0\uacfc 5\uac1c"}
+{"asctime": "2025-09-19 11:56:00,527", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: support_program_search", "session_id": "new-session-6a0b01b6-81af-42fd-9f0c-9b255cbcf6e8", "response_length": 2402}
+{"asctime": "2025-09-19 11:56:19,500", "name": "api.chat", "levelname": "INFO", "message": "\ucc44\ud305 \uc694\uccad \uc218\uc2e0", "session_id": "new-session-fb0b80eb-c9c5-4577-b9fc-ada6968180f1", "message_type": "chat", "message_length": 52}
+{"asctime": "2025-09-19 11:56:20,790", "name": "httpx", "levelname": "INFO", "message": "HTTP Request: POST https://api.openai.com/v1/chat/completions \"HTTP/1.1 200 OK\""}
+{"asctime": "2025-09-19 11:56:20,794", "name": "tools.bizgo_tools", "levelname": "INFO", "message": "\uc0ac\uc5c5\uacc4\ud68d\uc11c \uc0dd\uc131 \uc644\ub8cc: \uc0ac\uc5c5\uacc4\ud68d\uc11c \uc791\uc131\ud574\uc918, \uc139\uc158: \uc804\uccb4"}
+{"asctime": "2025-09-19 11:56:20,794", "name": "api.chat", "levelname": "INFO", "message": "\ub3c4\uad6c \uc0ac\uc6a9 \uc644\ub8cc: business_plan_generator", "session_id": "new-session-fb0b80eb-c9c5-4577-b9fc-ada6968180f1", "response_length": 96}
+{"asctime": "2025-09-19 11:56:27,762", "name": "main", "levelname": "INFO", "message": "BizGO \uc11c\ubc84 \uc885\ub8cc", "event": "server_shutdown"}

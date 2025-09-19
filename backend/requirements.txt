@@ -1,0 +1,23 @@
+# ===============================
+# BizGO Backend Dependencies
+# ===============================
+# Web Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+# AI & Machine Learning
+langchain==0.2.12
+langchain-openai==0.1.17
+langchain-community==0.2.12
+sentence-transformers==5.1.0
+faiss-cpu==1.12.0
+openai>=1.32.0
+# Data Processing
+pandas==2.1.4
+numpy==1.26.4
+# Configuration & Environment
+python-dotenv==1.0.0
+pydantic==2.11.7
+# Logging & Monitoring
+python-json-logger==2.0.7
+# Development & Testing
+python-multipart==0.0.6
